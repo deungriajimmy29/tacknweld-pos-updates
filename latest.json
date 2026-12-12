@@ -2,13 +2,13 @@
   "schema": 2,
   "product_id": "pos-main",
   "channel": "stable",
-  "version": "1.1.83",
-  "download_url": "https://github.com/deungriajimmy29/tacknweld-pos-updates/releases/download/v1.1.83/TacknWeldPOS_Secure_Setup_v1.1.83.exe",
-  "sha256": "27DD6F78FB1D28213EBD83BFED2DD7B7928E4F7D5AC254EE5C0D888DE1100B50",
-  "filename": "TacknWeldPOS_Secure_Setup_v1.1.83.exe",
-  "size_bytes": 83104483,
-  "published_at": "2026-12-11",
-  "release_notes": "TacknWeld POS improvements and fixes for version 1.1.83."
+  "version": "1.1.84",
+  "download_url": "https://github.com/deungriajimmy29/tacknweld-pos-updates/releases/download/v1.1.84/TacknWeldPOS_Secure_Setup_v1.1.84.exe",
+  "sha256": "47DA5270AFC84BA6D6E82DACFAB6F514CB5E8959E89C672DAD404B30EF5FFAE2",
+  "filename": "TacknWeldPOS_Secure_Setup_v1.1.84.exe",
+  "size_bytes": 83107134,
+  "published_at": "2026-12-12",
+  "release_notes": "Fix subscriber dashboard hiding"
 }
 
 
