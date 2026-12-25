@@ -2,15 +2,14 @@
   "schema": 2,
   "product_id": "pos-main",
   "channel": "stable",
-  "version": "1.1.88",
-  "download_url": "https://github.com/deungriajimmy29/tacknweld-pos-updates/releases/download/v1.1.88/TacknWeldPOS_Secure_Setup_v1.1.88.exe",
-  "sha256": "99E9D9CF89F0E80F9F989137135B2B371C280BDE34D827561D90BD8507DDBA43",
-  "filename": "TacknWeldPOS_Secure_Setup_v1.1.88.exe",
-  "size_bytes": 83313532,
-  "published_at": "2026-12-24",
-  "release_notes": "emerency notes updates"
+  "version": "1.1.89",
+  "download_url": "https://github.com/deungriajimmy29/tacknweld-pos-updates/releases/download/v1.1.89/TacknWeldPOS_Secure_Setup_v1.1.89.exe",
+  "sha256": "847331488D8E003E403FBD9CF87ADEF461B28457587AF9E288CFFD34597A1999",
+  "filename": "TacknWeldPOS_Secure_Setup_v1.1.89.exe",
+  "size_bytes": 83309069,
+  "published_at": "2026-12-25",
+  "release_notes": "login window fix"
 }
-
 
 
 
